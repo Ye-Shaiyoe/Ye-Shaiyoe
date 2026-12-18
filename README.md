@@ -37,7 +37,7 @@
 
 <p align="center">
   <img height="160" src="https://github-readme-stats.vercel.app/api?username=Ye-Shaiyoe&show_icons=true&theme=tokyonight&hide_border=true&title_color=ff8fab" alt="GitHub Stats" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ye-Shaiyoe&layout=compact&theme=tokyonight&hide_border=true&hide=blade,css,html,php,go,javascript" alt="Top Languages" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ye-Shaiyoe&layout=compact&theme=tokyonight&hide_border=true&hide=blade,css,html,php,go,javascript,hack" alt="Top Languages" />
 </p>
 
 <p align="center">
