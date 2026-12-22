@@ -1,4 +1,4 @@
-# 🌸 Muhammad Yusuf Akram | ユーザー
+# Muhammad Yusuf Akram | ユーザー
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&pause=1000&color=FF8FAB&center=true&vCenter=true&width=500&lines=Hello%2C+World!+%E2%9C%A8;Low-Level+Engineering+Enthusiast;Building+things+from+scratch" alt="Typing SVG" />
@@ -12,11 +12,11 @@
 
 ### 🧑‍💻 About Me
 
-- 🎌 Indonesian developer & anime enthusiast
-- ⚙️ Interested in Low-Level Engineering and Operating Systems
-- 🦀 Currently building **NyxaraOS**
-- 💻 Exploring systems programming, networking & cybersecurity
-- 🌱 Always learning, always building.
+- Indonesian developer & anime enthusiast
+- Interested in Low-Level Engineering and Operating Systems
+- Currently building **NyxaraOS**
+- Exploring systems programming, networking & cybersecurity
+- Always learning, always building.
 
 ### ⚡ Tech Stack
 
@@ -28,10 +28,10 @@
 
 | Project | Description |
 | :-- | :-- |
-| 🦀 [NyxaraOS](https://github.com/Ye-Shaiyoe/NyxaraOS) | UNIX-like OS built from scratch |
-| ⚙️ [NyxC](https://github.com/Ye-Shaiyoe/NyxC) | Custom programming language & compiler |
-| 🌐 [netoolfy](https://github.com/Ye-Shaiyoe/netoolfy) | Network diagnostic toolkit |
-| 📡 [Monitoring ESP32](https://github.com/Ye-Shaiyoe/MONITORING_ESP32C5_REALTIME) | Real-time environmental monitoring |
+| [NyxaraOS](https://github.com/Ye-Shaiyoe/NyxaraOS) | UNIX-like OS built from scratch |
+| [NyxC](https://github.com/Ye-Shaiyoe/NyxC) | Custom programming language & compiler |
+| [netoolfy](https://github.com/Ye-Shaiyoe/netoolfy) | Network diagnostic toolkit |
+| [Monitoring ESP32](https://github.com/Ye-Shaiyoe/MONITORING_ESP32C5_REALTIME) | Real-time environmental monitoring |
 
 ### 📊 GitHub Stats
 
