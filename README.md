@@ -1,57 +1,28 @@
-# Muhammad Yusuf Akram | ユーザー
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-graph?username=ye-shaiyoe&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F211990703%3Fu%3D9330771b30eeaa9dcd906b57cc88adae23e60b3c%26v%3D4&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/map-graph?username=ye-shaiyoe&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F211990703%3Fu%3D9330771b30eeaa9dcd906b57cc88adae23e60b3c%26v%3D4&mode=dark&v=2026-11-11" width="100%" alt="A map of Yusuf Akram's projects" />
+</picture>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&pause=1000&color=FF8FAB&center=true&vCenter=true&width=500&lines=Hello%2C+World!+%E2%9C%A8;Low-Level+Engineering+Enthusiast;Building+things+from+scratch" alt="Typing SVG" />
-</p>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-legend?username=ye-shaiyoe&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/map-legend?username=ye-shaiyoe&mode=dark&v=2026-11-11" width="100%" alt="Languages on the map" />
+</picture>
 
-<p align="center">
-  <i>"I will be the best."</i>
-</p>
+<a href="https://github.com/ye-shaiyoe">GitHub</a>
 
----
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/atlas-about?username=ye-shaiyoe&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/atlas-about?username=ye-shaiyoe&mode=dark&v=2026-11-11" width="100%" alt="About Yusuf Akram: Low-Level Engineering" />
+</picture>
 
-### 🧑‍💻 About Me
+### Up close
 
-- Indonesian developer & anime enthusiast
-- Interested in Low-Level Engineering and Operating Systems
-- Currently building **NyxaraOS**
-- Exploring systems programming, networking & cybersecurity
-- Always learning, always building.
+<a href="https://github.com/Ye-Shaiyoe/NyxaraOS"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=ye-shaiyoe&i=0&r=NyxaraOS&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=ye-shaiyoe&i=0&r=NyxaraOS&mode=dark&v=2026-11-11" width="49%" alt="NyxaraOS: This is Nyxara Operating System, create from scratch. UNIX-like OS" /></picture></a> <a href="https://github.com/Ye-Shaiyoe/NyxC"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=ye-shaiyoe&i=1&r=NyxC&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=ye-shaiyoe&i=1&r=NyxC&mode=dark&v=2026-11-11" width="49%" alt="NyxC: This is a programming language and compiler specifically made for my operating system, NyxaraOS" /></picture></a>
+<a href="https://github.com/Ye-Shaiyoe/MONITORING_ESP32C5_REALTIME"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=ye-shaiyoe&i=2&r=MONITORING_ESP32C5_REALTIME&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=ye-shaiyoe&i=2&r=MONITORING_ESP32C5_REALTIME&mode=dark&v=2026-11-11" width="49%" alt="MONITORING_ESP32C5_REALTIME: Arduino Programming Code, Migrating from ESP8266 too ESP32-C5. Temperature, Humidity, and Pressure  for lab massa. MHB-382SD dan Fluke 1620A DewK" /></picture></a> <a href="https://github.com/Ye-Shaiyoe/netoolfy"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=ye-shaiyoe&i=3&r=netoolfy&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=ye-shaiyoe&i=3&r=netoolfy&mode=dark&v=2026-11-11" width="49%" alt="netoolfy: tool untuk all in one pengecek server dengan cepat" /></picture></a>
 
-### ⚡ Tech Stack
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/atlas-log?username=ye-shaiyoe&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/atlas-log?username=ye-shaiyoe&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
+</picture>
 
-<p>
-  <img src="https://skillicons.dev/icons?i=rust,cpp,c,go,php,python,js,ts,html,css,postgres,docker,linux,git" alt="Tech Stack" />
-</p>
-
-### 🚀 Featured Projects
-
-| Project | Description |
-| :-- | :-- |
-| [NyxaraOS](https://github.com/Ye-Shaiyoe/NyxaraOS) | UNIX-like OS built from scratch |
-| [NyxC](https://github.com/Ye-Shaiyoe/NyxC) | Custom programming language & compiler |
-| [netoolfy](https://github.com/Ye-Shaiyoe/netoolfy) | Network diagnostic toolkit |
-| [Monitoring ESP32](https://github.com/Ye-Shaiyoe/MONITORING_ESP32C5_REALTIME) | Real-time environmental monitoring |
-
-### 📊 GitHub Stats
-
-<p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=Ye-Shaiyoe&show_icons=true&theme=tokyonight&hide_border=true&title_color=ff8fab" alt="GitHub Stats" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ye-Shaiyoe&layout=compact&theme=tokyonight&hide_border=true&hide=blade,css,html,php,go,javascript,ejs,hack,lua&langs_count=10" alt="Top Languages" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Ye-Shaiyoe&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</p>
-
----
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Status-Building%20NyxaraOS-ff8fab?style=for-the-badge&logo=github" alt="Status" />
-  <img src="https://img.shields.io/badge/Mode-Sage%20Mode-7aa2f7?style=for-the-badge" alt="Mode" />
-</p>
-
-<p align="center">
-  <i>「コードを書き、夢を実装する。」</i><br/>
-  <sub>Write code. Build dreams.</sub>
-</p>
+<sub>Project Map · drawn from my public repositories · made with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub>
