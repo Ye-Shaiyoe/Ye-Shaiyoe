@@ -4,6 +4,11 @@
 </picture>
 
 <picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-map?username=ye-shaiyoe&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/metro-map?username=ye-shaiyoe&mode=dark&v=2026-11-11" width="100%" alt="Yusuf Akram's repositories as a metro map, one line per language" />
+</picture>
+
+<picture>
   <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-legend?username=ye-shaiyoe&mode=light&v=2026-11-11" />
   <img src="https://www.gitskins.com/api/section/map-legend?username=ye-shaiyoe&mode=dark&v=2026-11-11" width="100%" alt="Languages on the map" />
 </picture>
